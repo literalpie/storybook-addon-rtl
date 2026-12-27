@@ -1,3 +1,26 @@
+# v4.0.0 (Sun Dec 27 2026)
+
+:tada: This release contains work from a new contributor! :tada:
+
+Thank you, YfengJ ([@YfengJ](https://github.com/YfengJ)), for all your work!
+
+#### 💥 Breaking Change
+
+- chore: update to storybook 11 [#54](https://github.com/literalpie/storybook-addon-rtl/pull/54) ([@literalpie](https://github.com/literalpie))
+
+#### 🐛 Bug Fix
+
+- pin GHA steps [#53](https://github.com/literalpie/storybook-addon-rtl/pull/53) ([@literalpie](https://github.com/literalpie))
+- Update dependencies 11 2026 [#52](https://github.com/literalpie/storybook-addon-rtl/pull/52) ([@literalpie](https://github.com/literalpie))
+- fix: remove unused preset export [#50](https://github.com/literalpie/storybook-addon-rtl/pull/50) ([@YfengJ](https://github.com/YfengJ))
+
+#### Authors: 2
+
+- Benjamin Kindle ([@literalpie](https://github.com/literalpie))
+- YfengJ ([@YfengJ](https://github.com/YfengJ))
+
+---
+
 # v3.0.2 (Sat May 16 2026)
 
 #### 🐛 Bug Fix
